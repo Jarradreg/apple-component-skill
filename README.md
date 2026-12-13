@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Apple Component Skill — Human Interface Guidelines condensed into a working method" width="100%">
+  <img src="assets/banner.png" alt="Apple Components Skill banner" width="100%">
 </p>
 
 <h3 align="center">Apple's Human Interface Guidelines, condensed into a method an agent can apply.</h3>
