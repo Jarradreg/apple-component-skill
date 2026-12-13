@@ -68,6 +68,20 @@ Download the ZIP, unzip it, and move the folder so this path exists:
 
 `<skills-directory>` is whichever folder your agent scans for skills — `~/.agents/skills` by default here, `~/.claude/skills` for Claude Code, `.cursor/skills` for Cursor. The folder name and the `name:` field must match: `apple-component-skill`.
 
+### If the clone fails
+
+`destination path ... already exists and is not an empty directory` means it is already installed. Update it in place instead of cloning:
+
+```powershell
+git -C "$env:USERPROFILE\.agents\skills\apple-component-skill" pull
+```
+
+```bash
+git -C ~/.agents/skills/apple-component-skill pull
+```
+
+`Too many arguments` is git receiving more than two arguments, usually because an unquoted path with a space got split. Keep the quotes around the destination and pass exactly two things: the URL and the folder.
+
 ---
 
 ## What it does
